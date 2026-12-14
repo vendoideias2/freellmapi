@@ -26,6 +26,10 @@ export const MODEL_PRICING: PricingRow[] = [
   ['cerebras', 'llama-4-maverick-17b-128e-instruct', 0.15, 0.60],
   ['cerebras', 'qwen3-235b', 0.455, 1.82],
 
+  // DeepSeek (paid API, BYOK)
+  ['deepseek', 'deepseek-chat', 0.27, 1.10],
+  ['deepseek', 'deepseek-reasoner', 0.55, 2.19],
+
   // Cloudflare Workers AI
   ['cloudflare', '@cf/deepseek-ai/deepseek-r1-distill-qwen-32b', 0.29, 0.29],
   ['cloudflare', '@cf/google/gemma-4-26b-a4b-it', 0.06, 0.33],

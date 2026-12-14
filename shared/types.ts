@@ -184,6 +184,8 @@ export type Platform =
   | 'radeon'
   | 'nvidia'
   | 'mistral'
+  // DeepSeek — OpenAI-compatible, paid API key (BYOK); not a free tier.
+  | 'deepseek'
   | 'sambanova'
   | 'openrouter'
   | 'cohere'

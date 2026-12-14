@@ -296,6 +296,16 @@ register(new OpenAICompatProvider({
   baseUrl: 'https://api.mistral.ai/v1',
 }));
 
+// DeepSeek - OpenAI-compatible, paid API key (BYOK). No free tier: used only
+// when the operator adds a DeepSeek key. Models come from the provider's own
+// /models (builtin discovery allowlist), since the signed catalog has no rows.
+register(new OpenAICompatProvider({
+  platform: 'deepseek',
+  name: 'DeepSeek',
+  baseUrl: 'https://api.deepseek.com/v1',
+  timeoutMs: 120_000,
+}));
+
 // OpenRouter - OpenAI-compatible with extra headers
 register(new OpenAICompatProvider({
   platform: 'openrouter',
